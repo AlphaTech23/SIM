@@ -7,6 +7,7 @@ export abstract class BaseModel {
 
   public static getSearchFieldByKey(key: string): EntitySearchField | undefined {
     const result = this.searchDaoMetadata.find((field) => field.key === key)
+    console.log(this.searchDaoMetadata)
     return result
   }
 

@@ -306,7 +306,46 @@ const french = {
           list: '@.capitalize:entities.typeOffre.name @:common.list',
         },
       },
-      
+      evenement: {
+        name: 'evenement | evenements',
+        nav: {
+          title: '@.capitalize:entities.evenement.name',
+          create: 'Create @.capitalize:entities.evenement.name',
+          list: '@.capitalize:entities.evenement.name @:common.list',
+        },
+      },
+      evenementsStatut: {
+        name: 'evenementsStatut | evenementsStatuts',
+        nav: {
+          title: '@.capitalize:entities.evenementsStatut.name',
+          create: 'Create @.capitalize:entities.evenementsStatut.name',
+          list: '@.capitalize:entities.evenementsStatut.name @:common.list',
+        },
+      },
+      inscriptionEvenement: {
+        name: 'inscriptionEvenement | inscriptionEvenements',
+        nav: {
+          title: '@.capitalize:entities.inscriptionEvenement.name',
+          create: 'Create @.capitalize:entities.inscriptionEvenement.name',
+          list: '@.capitalize:entities.inscriptionEvenement.name @:common.list',
+        },
+      },
+      statutEvenement: {
+        name: 'statutEvenement | statutEvenements',
+        nav: {
+          title: '@.capitalize:entities.statutEvenement.name',
+          create: 'Create @.capitalize:entities.statutEvenement.name',
+          list: '@.capitalize:entities.statutEvenement.name @:common.list',
+        },
+      },
+      visibilite: {
+        name: 'visibilite | visibilites',
+        nav: {
+          title: '@.capitalize:entities.visibilite.name',
+          create: 'Create @.capitalize:entities.visibilite.name',
+          list: '@.capitalize:entities.visibilite.name @:common.list',
+        },
+      },
     },
     views: {
       vRendezVou: {

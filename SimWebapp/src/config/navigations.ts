@@ -213,7 +213,75 @@ const navigations = [
           },
         ]
       },
+      {
+        navTitle:'entities.evenement.nav.title',
+        navChilds:[
+          {
+            navTitle: 'entities.evenement.nav.list',
+            navLink: '/evenements',
+          },
+          {
+            navTitle: 'entities.evenement.nav.create',
+            navLink: '/evenements/create',
+          },
+        ]
+      },
       
+      {
+        navTitle:'entities.evenementsStatut.nav.title',
+        navChilds:[
+          {
+            navTitle: 'entities.evenementsStatut.nav.list',
+            navLink: '/evenementsStatuts',
+          },
+          {
+            navTitle: 'entities.evenementsStatut.nav.create',
+            navLink: '/evenementsStatuts/create',
+          },
+        ]
+      },
+      
+      {
+        navTitle:'entities.inscriptionEvenement.nav.title',
+        navChilds:[
+          {
+            navTitle: 'entities.inscriptionEvenement.nav.list',
+            navLink: '/inscriptionEvenements',
+          },
+          {
+            navTitle: 'entities.inscriptionEvenement.nav.create',
+            navLink: '/inscriptionEvenements/create',
+          },
+        ]
+      },
+      
+      {
+        navTitle:'entities.statutEvenement.nav.title',
+        navChilds:[
+          {
+            navTitle: 'entities.statutEvenement.nav.list',
+            navLink: '/statutEvenements',
+          },
+          {
+            navTitle: 'entities.statutEvenement.nav.create',
+            navLink: '/statutEvenements/create',
+          },
+        ]
+      },
+      
+      {
+        navTitle:'entities.visibilite.nav.title',
+        navChilds:[
+          {
+            navTitle: 'entities.visibilite.nav.list',
+            navLink: '/visibilites',
+          },
+          {
+            navTitle: 'entities.visibilite.nav.create',
+            navLink: '/visibilites/create',
+          },
+        ]
+      },
       
     ],
   },

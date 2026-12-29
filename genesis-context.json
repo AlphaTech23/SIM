@@ -9817,5 +9817,20 @@
     "childTable" : "sujets_membres",
     "mandatory" : true,
     "hasForm" : true
+  }, {
+    "parentTable" : "visibilites",
+    "childTable" : "evenements",
+    "mandatory" : true,
+    "hasForm" : true
+  }, {
+    "parentTable" : "evenements",
+    "childTable" : "evenements_statut",
+    "mandatory" : true,
+    "hasForm" : true
+  }, {
+    "parentTable" : "evenements",
+    "childTable" : "inscription_evenements",
+    "mandatory" : true,
+    "hasForm" : true
   } ]
 }

@@ -70,6 +70,7 @@ public class SecurityConfig {
           .authorizeHttpRequests(auth -> auth
 
               // Routes publiques
+              // .requestMatchers("/auth/login", "/auth/register", "/auth/refresh").permitAll()
               .requestMatchers("/auth/login", "/auth/refresh").permitAll()
 
               // Swagger accessible uniquement aux ADMIN

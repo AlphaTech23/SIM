@@ -1,388 +1,438 @@
 <template>
-  <div class="w-full">
-    <!-- Header -->
-    <div class="items-center mb-6">
-      <h2 class="text-xl font-bold text-primary">{{ $t('home.greetDeveloper') }}</h2>
-      <span class="text-gray-500">{{ $t('home.welcome') }}</span>
+    <div class="w-full">
+        <!-- Header -->
+        <div class="items-center mb-6">
+            <h2 class="text-xl font-bold text-primary">{{ $t('home.greetDeveloper') }}</h2>
+            <span class="text-gray-500">{{ $t('home.welcome') }}</span>
+        </div>
+
+        <h2 class="text-xl font-bold text-neutral">{{ $t('home.titles.entities') }}</h2>
+        <hr class="border-gray-200 mb-4" />
+        <!-- Quick Actions -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">Activites</h3>
+                <ul class="menu w-full">
+                    <li @click="useActivite.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of Activite
+                        </span>
+                    </li>
+
+                    <li @click="useActivite.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new Activite
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">ActivitesMembres</h3>
+                <ul class="menu w-full">
+                    <li @click="useActivitesMembre.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of ActivitesMembre
+                        </span>
+                    </li>
+
+                    <li @click="useActivitesMembre.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new ActivitesMembre
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">ChoixHoraireDemandeurs</h3>
+                <ul class="menu w-full">
+                    <li @click="useChoixHoraireDemandeur.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of ChoixHoraireDemandeur
+                        </span>
+                    </li>
+
+                    <li @click="useChoixHoraireDemandeur.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new ChoixHoraireDemandeur
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">CiblesOffres</h3>
+                <ul class="menu w-full">
+                    <li @click="useCiblesOffre.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of CiblesOffre
+                        </span>
+                    </li>
+
+                    <li @click="useCiblesOffre.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new CiblesOffre
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">HistoOffres</h3>
+                <ul class="menu w-full">
+                    <li @click="useHistoOffre.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of HistoOffre
+                        </span>
+                    </li>
+
+                    <li @click="useHistoOffre.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new HistoOffre
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">Membres</h3>
+                <ul class="menu w-full">
+                    <li @click="useMembre.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of Membre
+                        </span>
+                    </li>
+
+                    <li @click="useMembre.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new Membre
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">Offres</h3>
+                <ul class="menu w-full">
+                    <li @click="useOffre.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of Offre
+                        </span>
+                    </li>
+
+                    <li @click="useOffre.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new Offre
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">RendezVous</h3>
+                <ul class="menu w-full">
+                    <li @click="useRendezVou.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of RendezVou
+                        </span>
+                    </li>
+
+                    <li @click="useRendezVou.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new RendezVou
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">Secteurs</h3>
+                <ul class="menu w-full">
+                    <li @click="useSecteur.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of Secteur
+                        </span>
+                    </li>
+
+                    <li @click="useSecteur.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new Secteur
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">Statuts</h3>
+                <ul class="menu w-full">
+                    <li @click="useStatut.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of Statut
+                        </span>
+                    </li>
+
+                    <li @click="useStatut.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new Statut
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">StatutOffres</h3>
+                <ul class="menu w-full">
+                    <li @click="useStatutOffre.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of StatutOffre
+                        </span>
+                    </li>
+
+                    <li @click="useStatutOffre.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new StatutOffre
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">StatutRendezVous</h3>
+                <ul class="menu w-full">
+                    <li @click="useStatutRendezVou.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of StatutRendezVou
+                        </span>
+                    </li>
+
+                    <li @click="useStatutRendezVou.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new StatutRendezVou
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">Sujets</h3>
+                <ul class="menu w-full">
+                    <li @click="useSujet.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of Sujet
+                        </span>
+                    </li>
+
+                    <li @click="useSujet.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new Sujet
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">SujetsMembres</h3>
+                <ul class="menu w-full">
+                    <li @click="useSujetsMembre.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of SujetsMembre
+                        </span>
+                    </li>
+
+                    <li @click="useSujetsMembre.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new SujetsMembre
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">TypeOffres</h3>
+                <ul class="menu w-full">
+                    <li @click="useTypeOffre.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of TypeOffre
+                        </span>
+                    </li>
+
+                    <li @click="useTypeOffre.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new TypeOffre
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">Evenements</h3>
+                <ul class="menu w-full">
+                    <li @click="useEvenement.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of Evenement
+                        </span>
+                    </li>
+
+                    <li @click="useEvenement.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new Evenement
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">EvenementsStatuts</h3>
+                <ul class="menu w-full">
+                    <li @click="useEvenementsStatut.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of EvenementsStatut
+                        </span>
+                    </li>
+
+                    <li @click="useEvenementsStatut.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new EvenementsStatut
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">InscriptionEvenements</h3>
+                <ul class="menu w-full">
+                    <li @click="useInscriptionEvenement.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of InscriptionEvenement
+                        </span>
+                    </li>
+
+                    <li @click="useInscriptionEvenement.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new InscriptionEvenement
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">StatutEvenements</h3>
+                <ul class="menu w-full">
+                    <li @click="useStatutEvenement.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of StatutEvenement
+                        </span>
+                    </li>
+
+                    <li @click="useStatutEvenement.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new StatutEvenement
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">Visibilites</h3>
+                <ul class="menu w-full">
+                    <li @click="useVisibilite.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of Visibilite
+                        </span>
+                    </li>
+
+                    <li @click="useVisibilite.goToCreateFormView()">
+                        <span>
+                            <LinkIcon />
+                            Add new Visibilite
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <h2 class="text-xl font-bold text-neutral">{{ $t('home.titles.views') }}</h2>
+        <hr class="border-gray-200 mb-4" />
+        <!-- Quick Actions -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">VRendezVous</h3>
+                <ul class="menu w-full">
+                    <li @click="useVRendezVou.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of VRendezVou
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">VRendezVousAcceptes</h3>
+                <ul class="menu w-full">
+                    <li @click="useVRendezVousAccepte.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of VRendezVousAccepte
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">VRendezVousAnnules</h3>
+                <ul class="menu w-full">
+                    <li @click="useVRendezVousAnnule.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of VRendezVousAnnule
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">VRendezVousEnAttentes</h3>
+                <ul class="menu w-full">
+                    <li @click="useVRendezVousEnAttente.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of VRendezVousEnAttente
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start">
+                <h3 class="font-semibold text-lg mb-2">VRendezVousRefuses</h3>
+                <ul class="menu w-full">
+                    <li @click="useVRendezVousRefuse.goToListView()">
+                        <span>
+                            <LinkIcon />
+                            View list of VRendezVousRefuse
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
     </div>
-
-    <h2 class="text-xl font-bold text-neutral">{{ $t('home.titles.entities') }}</h2>
-    <hr class="border-gray-200 mb-4" />
-    <!-- Quick Actions -->
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">Activites</h3>
-        <ul class="menu w-full">
-          <li @click="useActivite.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of Activite
-            </span>
-          </li>
-
-          <li @click="useActivite.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new Activite
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">ActivitesMembres</h3>
-        <ul class="menu w-full">
-          <li @click="useActivitesMembre.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of ActivitesMembre
-            </span>
-          </li>
-
-          <li @click="useActivitesMembre.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new ActivitesMembre
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">ChoixHoraireDemandeurs</h3>
-        <ul class="menu w-full">
-          <li @click="useChoixHoraireDemandeur.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of ChoixHoraireDemandeur
-            </span>
-          </li>
-
-          <li @click="useChoixHoraireDemandeur.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new ChoixHoraireDemandeur
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">CiblesOffres</h3>
-        <ul class="menu w-full">
-          <li @click="useCiblesOffre.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of CiblesOffre
-            </span>
-          </li>
-
-          <li @click="useCiblesOffre.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new CiblesOffre
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">HistoOffres</h3>
-        <ul class="menu w-full">
-          <li @click="useHistoOffre.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of HistoOffre
-            </span>
-          </li>
-
-          <li @click="useHistoOffre.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new HistoOffre
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">Membres</h3>
-        <ul class="menu w-full">
-          <li @click="useMembre.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of Membre
-            </span>
-          </li>
-
-          <li @click="useMembre.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new Membre
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">Offres</h3>
-        <ul class="menu w-full">
-          <li @click="useOffre.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of Offre
-            </span>
-          </li>
-
-          <li @click="useOffre.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new Offre
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">RendezVous</h3>
-        <ul class="menu w-full">
-          <li @click="useRendezVou.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of RendezVou
-            </span>
-          </li>
-
-          <li @click="useRendezVou.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new RendezVou
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">Secteurs</h3>
-        <ul class="menu w-full">
-          <li @click="useSecteur.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of Secteur
-            </span>
-          </li>
-
-          <li @click="useSecteur.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new Secteur
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">Statuts</h3>
-        <ul class="menu w-full">
-          <li @click="useStatut.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of Statut
-            </span>
-          </li>
-
-          <li @click="useStatut.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new Statut
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">StatutOffres</h3>
-        <ul class="menu w-full">
-          <li @click="useStatutOffre.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of StatutOffre
-            </span>
-          </li>
-
-          <li @click="useStatutOffre.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new StatutOffre
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">StatutRendezVous</h3>
-        <ul class="menu w-full">
-          <li @click="useStatutRendezVou.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of StatutRendezVou
-            </span>
-          </li>
-
-          <li @click="useStatutRendezVou.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new StatutRendezVou
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">Sujets</h3>
-        <ul class="menu w-full">
-          <li @click="useSujet.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of Sujet
-            </span>
-          </li>
-
-          <li @click="useSujet.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new Sujet
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">SujetsMembres</h3>
-        <ul class="menu w-full">
-          <li @click="useSujetsMembre.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of SujetsMembre
-            </span>
-          </li>
-
-          <li @click="useSujetsMembre.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new SujetsMembre
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">TypeOffres</h3>
-        <ul class="menu w-full">
-          <li @click="useTypeOffre.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of TypeOffre
-            </span>
-          </li>
-
-          <li @click="useTypeOffre.goToCreateFormView()">
-            <span>
-              <LinkIcon />
-              Add new TypeOffre
-            </span>
-          </li>
-        </ul>
-      </div>
-    </div>
-
-    <h2 class="text-xl font-bold text-neutral">{{ $t('home.titles.views') }}</h2>
-    <hr class="border-gray-200 mb-4" />
-    <!-- Quick Actions -->
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
-      <div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">VRendezVous</h3>
-        <ul class="menu w-full">
-          <li @click="useVRendezVou.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of VRendezVou
-            </span>
-          </li>
-        </ul>
-      </div>
-<div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">VRendezVousAcceptes</h3>
-        <ul class="menu w-full">
-          <li @click="useVRendezVousAccepte.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of VRendezVousAccepte
-            </span>
-          </li>
-        </ul>
-      </div>
-<div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">VRendezVousAnnules</h3>
-        <ul class="menu w-full">
-          <li @click="useVRendezVousAnnule.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of VRendezVousAnnule
-            </span>
-          </li>
-        </ul>
-      </div>
-<div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">VRendezVousEnAttentes</h3>
-        <ul class="menu w-full">
-          <li @click="useVRendezVousEnAttente.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of VRendezVousEnAttente
-            </span>
-          </li>
-        </ul>
-      </div>
-<div
-        class="p-4 bg-base-100 shadow-md rounded-xl flex flex-col border border-gray-200 items-start"
-      >
-        <h3 class="font-semibold text-lg mb-2">VRendezVousRefuses</h3>
-        <ul class="menu w-full">
-          <li @click="useVRendezVousRefuse.goToListView()">
-            <span>
-              <LinkIcon />
-              View list of VRendezVousRefuse
-            </span>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </div>
 </template>
 
 <script setup lang="ts">
@@ -407,6 +457,11 @@ import { useVRendezVousAcceptes } from '@/composables/useVRendezVousAcceptes'
 import { useVRendezVousAnnules } from '@/composables/useVRendezVousAnnules'
 import { useVRendezVousEnAttentes } from '@/composables/useVRendezVousEnAttentes'
 import { useVRendezVousRefuses } from '@/composables/useVRendezVousRefuses'
+import { useEvenements } from '@/composables/useEvenements'
+import { useEvenementsStatuts } from '@/composables/useEvenementsStatuts'
+import { useInscriptionEvenements } from '@/composables/useInscriptionEvenements'
+import { useStatutEvenements } from '@/composables/useStatutEvenements'
+import { useVisibilites } from '@/composables/useVisibilites'
 
 const useActivite = useActivites()
 const useActivitesMembre = useActivitesMembres()
@@ -428,4 +483,9 @@ const useVRendezVousAccepte = useVRendezVousAcceptes()
 const useVRendezVousAnnule = useVRendezVousAnnules()
 const useVRendezVousEnAttente = useVRendezVousEnAttentes()
 const useVRendezVousRefuse = useVRendezVousRefuses()
+const useEvenement = useEvenements()
+const useEvenementsStatut = useEvenementsStatuts()
+const useInscriptionEvenement = useInscriptionEvenements()
+const useStatutEvenement = useStatutEvenements()
+const useVisibilite = useVisibilites()
 </script>
