@@ -25,6 +25,11 @@ import vRendezVousAccepteRoutes from './entities/vRendezVousAccepteRoutes'
 import vRendezVousAnnuleRoutes from './entities/vRendezVousAnnuleRoutes'
 import vRendezVousEnAttenteRoutes from './entities/vRendezVousEnAttenteRoutes'
 import vRendezVousRefuseRoutes from './entities/vRendezVousRefuseRoutes'
+import evenementRoutes from './entities/evenementRoutes'
+import evenementsStatutRoutes from './entities/evenementsStatutRoutes'
+import inscriptionEvenementRoutes from './entities/inscriptionEvenementRoutes'
+import statutEvenementRoutes from './entities/statutEvenementRoutes'
+import visibiliteRoutes from './entities/visibiliteRoutes'
 
 const routes: Array<RouteRecordRaw> = [
   {
@@ -74,6 +79,11 @@ const routes: Array<RouteRecordRaw> = [
       ...vRendezVousAnnuleRoutes,
       ...vRendezVousEnAttenteRoutes,
       ...vRendezVousRefuseRoutes,
+      ...evenementRoutes,
+      ...evenementsStatutRoutes,
+      ...inscriptionEvenementRoutes,
+      ...statutEvenementRoutes,
+      ...visibiliteRoutes,
     ],
   },
   {

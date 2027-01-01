@@ -78,6 +78,25 @@
 "v_rendez_vous_refuses": {
     "list": ["idRendezVous", "idDemandeur", "membreDemandeur", "logoDemandeur", "telephoneMembreDemandeur", "emailMembreDemandeur", "whatsappMembreDemandeur", "adresseMembreDemandeur", "idSecteurDemandeur", "secteurDemandeur", "descriptionSecteurDemandeur", "idReceveur", "idSujetReceveur", "libeleSujetReceveur", "descriptionSujetReceveur", "nomReceveur", "prenomReceveur", "fonctionReceveur", "telephoneReceveur", "emailReceveur", "whatsappReceveur", "adresseReceveur", "idMembreReceveur", "membreReceveur", "logoReceveur", "telephoneMembreReceveur", "emailMembreReceveur", "whatsappMembreReceveur", "adresseMembreReceveur", "idSecteurReceveur", "secteurReceveur", "descriptionSecteurReceveur", "contexte", "dateRdv", "idStatut", "statut", "dateChangementStatut", "remarque", "historiqueStatuts", "creneaux"],
     "detail": ["idRendezVous", "idDemandeur", "membreDemandeur", "logoDemandeur", "telephoneMembreDemandeur", "emailMembreDemandeur", "whatsappMembreDemandeur", "adresseMembreDemandeur", "idSecteurDemandeur", "secteurDemandeur", "descriptionSecteurDemandeur", "idReceveur", "idSujetReceveur", "libeleSujetReceveur", "descriptionSujetReceveur", "nomReceveur", "prenomReceveur", "fonctionReceveur", "telephoneReceveur", "emailReceveur", "whatsappReceveur", "adresseReceveur", "idMembreReceveur", "membreReceveur", "logoReceveur", "telephoneMembreReceveur", "emailMembreReceveur", "whatsappMembreReceveur", "adresseMembreReceveur", "idSecteurReceveur", "secteurReceveur", "descriptionSecteurReceveur", "contexte", "dateRdv", "idStatut", "statut", "dateChangementStatut", "remarque", "historiqueStatuts", "creneaux"]
+  },
+"evenements": {
+    "list": ["id", "titreEvenement", "lieuEvenement", "dateEvenement", "dateFin", "descriptions", "miniatureEvenement", "idvisibiliteVisibilites", "idorganisateurMembres"],
+    "detail": ["id", "titreEvenement", "lieuEvenement", "dateEvenement", "dateFin", "descriptions", "miniatureEvenement", "idvisibiliteVisibilites", "idorganisateurMembres"]
+  },
+"evenements_statut": {
+    "list": ["id", "idevenementEvenements", "idstatutevenementStatutEvenements", "idmodifieurMembres", "dateModification"],
+    "detail": ["id", "idevenementEvenements", "idstatutevenementStatutEvenements", "idmodifieurMembres", "dateModification"]
+  },
+"inscription_evenements": {
+    "list": ["id", "idevenementEvenements", "idutilisateurMembres", "dateInscription"],
+    "detail": ["id", "idevenementEvenements", "idutilisateurMembres", "dateInscription"]
+  },
+"statut_evenements": {
+    "list": ["id", "libelle"],
+    "detail": ["id", "libelle"]
+  },
+"visibilites": {
+    "list": ["id", "libelle"],
+    "detail": ["id", "libelle"]
   }
-
 }
